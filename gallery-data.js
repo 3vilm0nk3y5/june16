@@ -1,6 +1,14 @@
 // Managed by admin.html. If editing by hand, keep strict JSON: double quotes, no trailing commas.
 window.JVF_GALLERY_ITEMS = [
   {
+    "image": "assets/uploads/photo-1796680199376.jpg",
+    "category": "community",
+    "tag": "FORUM & PEOPLE",
+    "title": "Art meetup",
+    "description": "Art expo meetup",
+    "alt": "Art meetup"
+  },
+  {
     "image": "assets/gallery-tribute-mmaga-molefe.jpg",
     "category": "recognition",
     "tag": "RECOGNITION",
