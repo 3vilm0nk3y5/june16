@@ -44,7 +44,7 @@ async function readList(file, ref) {
   const text = new TextDecoder().decode(bytes);
   const match = text.match(new RegExp('^window\\.' + file.name + '\\s*=\\s*([\\s\\S]*?);\\s*$', 'm'));
   try { return JSON.parse(match[1]); }
-  catch (e) { throw new Error(file.path + ' was edited by hand and can no longer be read. Ask the administrator to fix it.'); }
+  catch (e) { throw new Error('Could not read ' + file.path + ' from ' + REPO + '. Send this message to the administrator.'); }
 }
 
 const writeList = (file, list) =>
