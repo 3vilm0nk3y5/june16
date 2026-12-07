@@ -1,6 +1,6 @@
 // Forum admin: publishes gallery photos and events by committing to the GitHub repository.
 // No access key is stored in this file or anywhere in the repository.
-const REPO = '3vilm0nk3y5/june16vetforum.'; // the full stop is part of the repository name
+const REPO = '3vilm0nk3y5/june16';
 const BRANCH = 'main';
 const API = 'https://api.github.com/repos/' + REPO;
 const FILES = {
