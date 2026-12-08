@@ -92,3 +92,7 @@
 .team-carousel-compact .carousel-track{grid-auto-columns:calc((100% - 18px)/2);gap:18px}
 @media(max-width:820px){.carousel-track{grid-auto-columns:calc((100% - 24px)/2)}.team-section{padding-block:64px}}
 @media(max-width:560px){.carousel-track,.team-carousel-compact .carousel-track{grid-auto-columns:86%;gap:14px}}
+
+/* YouTube players on the media page */
+.media-embed{display:block;width:100%;aspect-ratio:16/9;border:0;background:#161616;border-radius:10px}
+.video-placeholder-grid{align-content:start}
