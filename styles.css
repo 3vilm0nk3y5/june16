@@ -80,7 +80,7 @@
 .carousel-track::-webkit-scrollbar{display:none}
 .team-tile{margin:0;scroll-snap-align:start;background:#262522;border:1px solid #ffffff17;border-radius:14px;overflow:hidden;transition:border-color .25s}
 .team-tile:hover{border-color:var(--gold)}
-.team-tile img{width:100%;height:auto;aspect-ratio:660/492;object-fit:cover}
+.team-tile img{width:100%;height:auto;aspect-ratio:576/492;object-fit:cover}
 .team-tile figcaption{padding:18px 16px 22px;text-align:center;border-top:3px solid var(--gold);height:100%}
 .team-tile strong{display:block;font-family:var(--display);font-size:18px;line-height:1.3;color:#fff}
 .team-tile span{display:block;margin-top:7px;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light)}
