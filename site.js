@@ -1,3 +1,7 @@
+// Show clean addresses even when someone follows an old .html link.
+if (location.protocol.startsWith('http') && location.pathname.endsWith('.html')) {
+  history.replaceState(null, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);
+}
 // June 16 Veterans-Forum static site interactions.
 // Content is kept in separate editable files: events-data.js and gallery-data.js.
 const EVENTS = Array.isArray(window.JVF_EVENTS) ? window.JVF_EVENTS : [];
@@ -181,3 +185,20 @@ if (year) year.textContent = new Date().getFullYear();
   close?.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 })();
+
+// Leadership carousel: arrow buttons move one tile at a time; swiping also works.
+document.querySelectorAll('[data-carousel]').forEach(carousel => {
+  const track = carousel.querySelector('.carousel-track');
+  const prev = carousel.querySelector('[data-prev]');
+  const next = carousel.querySelector('[data-next]');
+  const step = () => track.children[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap);
+  const update = () => {
+    prev.disabled = track.scrollLeft <= 4;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+  };
+  prev.addEventListener('click', () => track.scrollBy({ left: -step() }));
+  next.addEventListener('click', () => track.scrollBy({ left: step() }));
+  track.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+});
